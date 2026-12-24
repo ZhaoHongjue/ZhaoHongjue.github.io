@@ -35,9 +35,9 @@ latest_posts:
 
 I’m Hongjue Zhao (赵泓珏), a third-year Ph.D. candidate in Computer Science at the [University of Illinois Urbana-Champaign](https://illinois.edu/), advised by [Prof. Tarek Abdelzaher](https://abdelzaher.cs.illinois.edu/).
 
-**When does better prediction lead to better control?** I study how robots use visual world models to plan toward distant goals. I’m particularly interested in how a planner scores possible futures and how those scores shape the actions a robot takes. I also build robot agents that can start moving while a language model is still generating the rest of a plan.
+My research lies at the intersection of **machine learning, dynamical systems, and control theory**. I am interested in both learning models of dynamical systems and using ideas from dynamics and control to better understand and design AI systems.
 
-My research draws on dynamical systems and self-supervised learning. I’ve worked on [learning continuous-time dynamics from irregular observations](/publications/#zhao2025accelerating), inferring missing information from multimodal sensors, and [steering language models with control theory](/publications/#zhao2026activation).
+Recently, my research has focused on **embodied AI**, particularly world models and robot agents operating in dynamic environments.
 
 Before UIUC, I earned a bachelor’s degree in Automation at [Zhejiang University](https://www.zju.edu.cn/), where I studied at [Chu Kochen Honors College](http://ckc.zju.edu.cn/ckcen/) and the [College of Control Science and Engineering](http://www.cse.zju.edu.cn/cseenglish/main.htm).
 
