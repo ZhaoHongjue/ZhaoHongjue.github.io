@@ -50,6 +50,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-am-recognized-as-a-gold-reviewer-for-icml-2026",
           title: 'I am recognized as a Gold Reviewer for ICML 2026!',
           description: "",
+          section: "News",},{id: "news-two-papers-have-been-accepted-for-2027-conditional-complementary-feature-learning-for-early-exit-networks-will-appear-at-iclr-and-spar-on-learning-from-distributed-sensors-will-appear-at-sensys",
+          title: 'Two papers have been accepted for 2027! Conditional Complementary Feature Learning for Early-Exit...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
