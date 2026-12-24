@@ -71,6 +71,21 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
+      - name: Check publication URLs
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          from urllib.parse import urlsplit
+
+          for path in Path("_bibliography").glob("*.bib"):
+              for n, line in enumerate(path.read_text().splitlines(), 1):
+                  match = re.match(r'\s*(paper|code|website|url)\s*=\s*[{"]([^}"]+)', line, re.I)
+                  if match:
+                      url = urlsplit(match[2].strip())
+                      if url.scheme not in ("http", "https") or not url.hostname:
+                          raise SystemExit(f"{path}:{n}: invalid {match[1]} URL")
+          PY
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:

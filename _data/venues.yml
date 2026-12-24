@@ -39,3 +39,12 @@
 "arXiv":
   url: https://arxiv.org/
   color: "#b31b1b"
+
+"TMLR":
+  color: "#15665f"
+
+"SenSys":
+  color: "#865218"
+
+"CogMI":
+  color: "#5a5299"

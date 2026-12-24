@@ -33,6 +33,12 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hello there! I am Hongjue Zhao (赵泓珏), a third-year Ph.D. candidate in Computer Science at [University of Illinois Urbana-Champaign (UIUC)](https://illinois.edu/), under the supervision of [Prof. Tarek Abdelzaher](https://abdelzaher.cs.illinois.edu/). I received my Bachelor’s degree in Automation from [Zhejiang University](https://www.zju.edu.cn/), where I was affiliated with [Chu Kochen Honor College](http://ckc.zju.edu.cn/ckcen/) and [College of Control Science and Engineering](http://www.cse.zju.edu.cn/cseenglish/main.htm).
+I’m Hongjue Zhao (赵泓珏), a third-year Ph.D. candidate in Computer Science at the [University of Illinois Urbana-Champaign](https://illinois.edu/), advised by [Prof. Tarek Abdelzaher](https://abdelzaher.cs.illinois.edu/).
 
-My research interests lie in **physics-informed machine learning for cyber-physical systems**. Specifically, I aim to **integrate AI with control theory** to enhance the performance, robustness, and reliability of AI algorithms across various applications. Currently I am focusing on latent world models for cyber-physical systems.
+**When does better prediction lead to better control?** I study how robots use visual world models to plan toward distant goals. I’m particularly interested in how a planner scores possible futures and how those scores shape the actions a robot takes. I also build robot agents that can start moving while a language model is still generating the rest of a plan.
+
+My research draws on dynamical systems and self-supervised learning. I’ve worked on [learning continuous-time dynamics from irregular observations](/publications/#zhao2025accelerating), inferring missing information from multimodal sensors, and [steering language models with control theory](/publications/#zhao2026activation).
+
+Before UIUC, I earned a bachelor’s degree in Automation at [Zhejiang University](https://www.zju.edu.cn/), where I studied at [Chu Kochen Honors College](http://ckc.zju.edu.cn/ckcen/) and the [College of Control Science and Engineering](http://www.cse.zju.edu.cn/cseenglish/main.htm).
+
+[Google Scholar](https://scholar.google.com/citations?user=OoBQWBUAAAAJ) · [GitHub](https://github.com/ZhaoHongjue) · [All publications](/publications/)
