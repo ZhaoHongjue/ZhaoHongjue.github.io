@@ -35,9 +35,10 @@ latest_posts:
 
 I’m Hongjue Zhao (赵泓珏), a third-year Ph.D. candidate in Computer Science at the [University of Illinois Urbana-Champaign](https://illinois.edu/), advised by [Prof. Tarek Abdelzaher](https://abdelzaher.cs.illinois.edu/).
 
-My research lies at the intersection of **machine learning, dynamical systems, and control theory**. I am interested in both learning models of dynamical systems and using ideas from dynamics and control to better understand and design AI systems.
+My research lies at the intersection of **machine learning, dynamical systems, and control theory**. I am broadly interested in two complementary directions.
 
-Recently, my research has focused on **embodied AI**, particularly world models and robot agents operating in dynamic environments.
+- **Learning for dynamical systems.** I study how to learn and predict system dynamics from real-world observations, particularly when data are noisy, incomplete, or multimodal. My work spans neural differential equations, time-series modeling, and world models for planning and control.
+- **Dynamics and control for AI.** I explore how mathematical tools from dynamical systems and control theory can help us understand and influence the behavior of AI systems, including large language models and embodied agents.
 
 Before UIUC, I earned a bachelor’s degree in Automation at [Zhejiang University](https://www.zju.edu.cn/), where I studied at [Chu Kochen Honors College](http://ckc.zju.edu.cn/ckcen/) and the [College of Control Science and Engineering](http://www.cse.zju.edu.cn/cseenglish/main.htm).
 
